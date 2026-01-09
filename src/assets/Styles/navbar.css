@@ -1,0 +1,43 @@
+.navbar {
+    background: linear-gradient(to top, rgb(9, 9, 110), black);
+    height: 8vh;
+    width: 100%;
+
+    ul {
+        display: flex;
+        justify-content: right;
+        align-items: center;
+        height: 100%;
+
+        li {
+            list-style-type: none;
+            margin: 0 1vw;
+
+
+            a {
+                color: white;
+                text-decoration: none;
+                display: flex;
+                place-items: center;
+                position: relative;
+
+            }
+            a::after{
+                position: absolute;
+                content: "";
+                top: 27px;
+                left: 0;
+                bottom: 0;
+                height: 2px;
+                width: 100%;
+                transform: scaleX(0);
+                transform-origin: left;
+                transition: transform .4s ease-in-out;
+                background-color: whitesmoke;
+            }
+            a:hover::after{
+                transform: scaleX(1);
+            }
+        }
+    }
+}

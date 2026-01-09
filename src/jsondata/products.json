@@ -1,0 +1,256 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "New Balance",
+      "price": 12000.5,
+      "description": "Crafted with a focus on comfort and simplicity, these shoes offer a perfect balance of style and support. Ideal for all-day wear, whether you’re on the move or keeping it casual.Crafted with a focus on comfort and simplicity, these shoes offer a perfect balance of style and support. Ideal for all-day wear, whether you’re on the move or keeping it casual.",
+      "category": "shoes",
+      "image": "https://i.pinimg.com/736x/00/ef/0f/00ef0f623c00d19bcf4380e3fee0cd74.jpg",
+      "rating": {
+        "rate": 3.9,
+        "count": 120
+      }
+    },
+    {
+      "id": "2",
+      "title": "Nike casuals",
+      "price": 22000,
+      "description": "Crafted with a focus on comfort and simplicity, these shoes offer a perfect balance of style and support. Ideal for all-day wear, whether you’re on the move or keeping it casual.",
+      "category": "shoes",
+      "image": "https://i.pinimg.com/1200x/87/b2/aa/87b2aa1f57fd9b2ac6f9e0d01072b385.jpg",
+      "rating": {
+        "rate": 4.1,
+        "count": 259
+      }
+    },
+    {
+      "id": "3",
+      "title": "New Balance 327",
+      "price": 8000,
+      "description": "Crafted with a focus on comfort and simplicity, these shoes offer a perfect balance of style and support. Ideal for all-day wear, whether you’re on the move or keeping it casual.",
+      "category": "shoes",
+      "image": "https://i.pinimg.com/736x/77/88/21/778821dc8676de592828ffded2ff95e5.jpg",
+      "rating": {
+        "rate": 4.7,
+        "count": 500
+      }
+    },
+    {
+      "id": "4",
+      "title": "Nike Air",
+      "price": 20000,
+      "description": "Crafted with a focus on comfort and simplicity, these shoes offer a perfect balance of style and support. Ideal for all-day wear, whether you’re on the move or keeping it casual.",
+      "category": "shoes",
+      "image": "https://i.pinimg.com/1200x/38/16/33/381633e580641ec2a0bb7c305184d4d1.jpg",
+      "rating": {
+        "rate": 2.1,
+        "count": 430
+      }
+    },
+    {
+      "id": "5",
+      "title": "Addidas forum84",
+      "price": 6950,
+      "description": "Crafted with a focus on comfort and simplicity, these shoes offer a perfect balance of style and support. Ideal for all-day wear, whether you’re on the move or keeping it casual.",
+      "category": "shoes",
+      "image": "https://i.pinimg.com/1200x/a1/39/ec/a139ecb1bbf77714f995ab47d9d34487.jpg",
+      "rating": {
+        "rate": 4.6,
+        "count": 400
+      }
+    },
+    {
+      "id": "6",
+      "title": "Nike black hoodie",
+      "price": 4500,
+      "description": "Built for comfort and styled for the streets, this hoodie delivers a relaxed fit, soft feel, and a timeless look—easy to wear, easy to style",
+      "category": "hoodie",
+      "image": "https://i.pinimg.com/736x/74/78/26/747826f3577506f625ad29c2a7c59e33.jpg",
+      "rating": {
+        "rate": 3.9,
+        "count": 70
+      }
+    },
+    {
+      "id": "7",
+      "title": "Nike brown hoodie",
+      "price": 4000,
+      "description": "Built for comfort and styled for the streets, this hoodie delivers a relaxed fit, soft feel, and a timeless look—easy to wear, easy to style",
+      "category": "hoodie",
+      "image": "https://i.pinimg.com/736x/1b/ad/fa/1badfa1a51f5f43df72a08b72bf7e622.jpg",
+      "rating": {
+        "rate": 3,
+        "count": 400
+      }
+    },
+    {
+      "id": "8",
+      "title": "Nike sweatshirt",
+      "price": 4000,
+      "description": "Relaxed, comfortable, and effortlessly stylish, this sweatshirt is made for everyday use. Pair it easily with jeans, joggers, or sneakers for a clean, modern look.",
+      "category": "sweatshirt",
+      "image": "https://i.pinimg.com/736x/45/a3/87/45a387eeab49c59a4e2b6697b9ba930e.jpg",
+      "rating": {
+        "rate": 1.9,
+        "count": 100
+      }
+    },
+    {
+      "id": "9",
+      "title": "Nike black sweatshirt",
+      "price": 5000,
+      "description": "Relaxed, comfortable, and effortlessly stylish, this sweatshirt is made for everyday use. Pair it easily with jeans, joggers, or sneakers for a clean, modern look.",
+      "category": "sweatshirt",
+      "image": "https://i.pinimg.com/1200x/d4/aa/3d/d4aa3d64c8c2af077325279bf586ea85.jpg",
+      "rating": {
+        "rate": 3.3,
+        "count": 203
+      }
+    },
+    {
+      "id": "10",
+      "title": "huni hoodie",
+      "price": 3500,
+      "description": "Built for comfort and styled for the streets, this hoodie delivers a relaxed fit, soft feel, and a timeless look—easy to wear, easy to style",
+      "category": "hoodie",
+      "image": "https://i.pinimg.com/736x/81/fa/1a/81fa1ae5026d7f8dcb3a0dfb9d493fb6.jpg",
+      "rating": {
+        "rate": 2.9,
+        "count": 470
+      }
+    },
+    {
+      "id": "11",
+      "title": "huni black hoodie",
+      "price": 5500,
+      "description": "Built for comfort and styled for the streets, this hoodie delivers a relaxed fit, soft feel, and a timeless look—easy to wear, easy to style",
+      "category": "hoodie",
+      "image": "https://i.pinimg.com/736x/34/ab/13/34ab13e5a032974d813e1c90e9f46663.jpg",
+      "rating": {
+        "rate": 4.8,
+        "count": 319
+      }
+    },
+    {
+      "id": "12",
+      "title": "huni white hoodie",
+      "price": 5000,
+      "description": "Built for comfort and styled for the streets, this hoodie delivers a relaxed fit, soft feel, and a timeless look—easy to wear, easy to style",
+      "category": "hoodie",
+      "image": "https://i.pinimg.com/736x/ff/15/3f/ff153f955dc99a6d38e237cfb67d7597.jpg",
+      "rating": {
+        "rate": 4.8,
+        "count": 400
+      }
+    },
+    {
+      "id": "13",
+      "title": "Nike Sweatshirt",
+      "price": 5999,
+      "description": "Relaxed, comfortable, and effortlessly stylish, this sweatshirt is made for everyday use. Pair it easily with jeans, joggers, or sneakers for a clean, modern look.",
+      "category": "sweatshirt",
+      "image": "https://i.pinimg.com/1200x/48/19/5a/48195abff71f8c75012afc210bf273ca.jpg",
+      "rating": {
+        "rate": 2.9,
+        "count": 250
+      }
+    },
+    {
+      "id": "14",
+      "title": "White Sweatshirt",
+      "price": 6999,
+      "description": "Relaxed, comfortable, and effortlessly stylish, this sweatshirt is made for everyday use. Pair it easily with jeans, joggers, or sneakers for a clean, modern look.",
+      "category": "sweatshirt",
+      "image": "https://i.pinimg.com/1200x/cc/c3/64/ccc36482312b8a44e019fef1671972cf.jpg",
+      "rating": {
+        "rate": 2.2,
+        "count": 140
+      }
+    },
+    {
+      "id": "15",
+      "title": "Blue Sweatshirt",
+      "price": 4999,
+      "description": "Relaxed, comfortable, and effortlessly stylish, this sweatshirt is made for everyday use. Pair it easily with jeans, joggers, or sneakers for a clean, modern look.",
+      "category": "sweatshirt",
+      "image": "https://i.pinimg.com/1200x/79/5d/1b/795d1bd1d6627e862720e5704d41302e.jpg",
+      "rating": {
+        "rate": 2.6,
+        "count": 235
+      }
+    },
+    {
+      "id": "16",
+      "title": "Nike Jacket",
+      "price": 7999,
+      "description": "Designed with quality denim and a timeless silhouette, this jacket delivers durability, comfort, and effortless style—perfect for all seasons.",
+      "category": "jacket",
+      "image": "https://i.pinimg.com/1200x/d1/e6/00/d1e60090133223eb9d4013f25f9697aa.jpg",
+      "rating": {
+        "rate": 2.9,
+        "count": 340
+      }
+    },
+    {
+      "id": "17",
+      "title": "Detroit Jacket",
+      "price": 8999,
+      "description": "Designed with quality denim and a timeless silhouette, this jacket delivers durability, comfort, and effortless style—perfect for all seasons.",
+      "category": "jacket",
+      "image": "https://i.pinimg.com/1200x/1a/5a/34/1a5a34cc33ae2db8091c4d5058da1c83.jpg",
+      "rating": {
+        "rate": 3.8,
+        "count": 679
+      }
+    },
+    {
+      "id": "18",
+      "title": "Detroit gray jacket ",
+      "price": 6999,
+      "description": "Designed with quality denim and a timeless silhouette, this jacket delivers durability, comfort, and effortless style—perfect for all seasons.",
+      "category": "jacket",
+      "image": "https://i.pinimg.com/1200x/e5/15/a3/e515a3bc09eb58bd835855e692bfb3d0.jpg",
+      "rating": {
+        "rate": 4.7,
+        "count": 130
+      }
+    },
+    {
+      "id": "19",
+      "title": "Denim Blue Jacket",
+      "price": 7500,
+      "description": "Designed with quality denim and a timeless silhouette, this jacket delivers durability, comfort, and effortless style—perfect for all seasons.",
+      "category": "jacket",
+      "image": "https://i.pinimg.com/736x/69/48/97/6948975b0831774fcaa460a545b71d47.jpg",
+      "rating": {
+        "rate": 4.5,
+        "count": 146
+      }
+    },
+    {
+      "id": "20",
+      "title": "Denim Red Jacket",
+      "price": 8999,
+      "description": "Designed with quality denim and a timeless silhouette, this jacket delivers durability, comfort, and effortless style—perfect for all seasons.",
+      "category": "jacket",
+      "image": "https://i.pinimg.com/1200x/16/00/8c/16008caa851f46fd28a10d1149692313.jpg",
+      "rating": {
+        "rate": 3.6,
+        "count": 145
+      }
+    },
+    {
+      "id": "604e",
+      "title": "Nike",
+      "price": "6900",
+      "image": "https://i.pinimg.com/736x/23/eb/b2/23ebb2d52277d7ac13226c18edffb29d.jpg",
+      "category": "shoes",
+      "description": "good shoes ad affordable price",
+      "rating": {
+        "rate": "4.2",
+        "count": "123"
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+.addproducts {
+    background: url('../Images/baground.jpg');
+    height: 92vh;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+
+    .form-box {
+        position: absolute;
+        border: none;
+        box-sizing: border-box;
+        box-shadow: 1px 4px 10px 2px rgba(255, 255, 255, 0.511);
+        background: rgba(255, 255, 255, 0.173);
+        border-radius: 10px;
+        margin: 12vh 0;
+        left: 30%;
+        width: 800px;
+        padding: 55px;
+
+        h1 {
+            text-align: center;
+            color: whitesmoke;
+
+        }
+
+        form {
+
+            /* color: whitesmoke; */
+            input,
+            textarea,
+            select {
+                caret-color: gray;
+                display: block;
+                margin: 1vh auto;
+                width: 400px;
+                height: 45px;
+                border-radius: 8px;
+                border: solid 1px rgba(255, 255, 255, 0.55);
+                box-shadow: 1px 1px 8px gray;
+                text-indent: 8px;
+                font-size: 18px;
+                /* outline: none; */
+                color: whitesmoke;
+                background: inherit;
+
+
+            }
+            select{
+                background-color: rgba(0, 0, 0, 0.616);
+            }
+
+            input::placeholder {
+                color: whitesmoke;
+                /* opacity: 1; */
+            }
+
+            textarea::placeholder{
+                color: whitesmoke;
+            }
+
+
+            button {
+                display: block;
+                margin: 3vh auto;
+                width: 400px;
+                height: 45px;
+                border-radius: 5px;
+                border: none;
+                box-shadow: 1px 1px 8px gray;
+                font-size: 20px;
+                cursor: pointer;
+                transition: .3s ease-in-out;
+                background: linear-gradient(to right, darkblue, blue);
+                color: white;
+            }
+
+            button:hover {
+                transform: scale(1.050);
+                transition: all .4s ease-in-out;
+                background: linear-gradient(to left, darkblue, blue);
+                color: white;
+
+            }
+        }
+    }
+}

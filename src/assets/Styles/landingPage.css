@@ -1,0 +1,48 @@
+.landingpage{
+    background: url('../Images/baground.jpg');
+    height: 92vh;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+
+    .box{
+        width: 100%;
+        padding-top: 100px;
+
+        h1{
+            text-align: center;
+            color:aliceblue;
+            font-family: 'Fascinate Inline';
+            font-size: 65px;
+        }
+        p{
+            color: aliceblue;
+            font-family: 'Lacquer';
+            text-align: center;
+            font-size: 30px;
+        }
+    }
+
+    .flex-box{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+
+        .hoodie, .shoes{
+            width: 400px;
+            background:linear-gradient(135deg, rgba(255,255,255,0.1),rgba(255,255,255,0));
+            -webkit-backdrop-filter: blur(20px);
+            backdrop-filter: blur(20px);
+            border: solig 1px rgba(255,255,255,0.18);
+            border-radius: 32px;
+            box-shadow: 0 8px 32px 0 rgba(0,0,0,0.37);
+        }
+
+        .matrix{
+            width: 540px;
+            /* height: 650px; */
+        }
+    }
+    
+}
